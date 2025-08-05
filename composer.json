@@ -1,6 +1,7 @@
 {
     "name": "ws-packages/color-code-converter",
     "description": "HEX code coverted to RGB color code",
+    "version": "1.4.5",
     "type": "library",
     "authors": [
         {
